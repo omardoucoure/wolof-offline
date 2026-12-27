@@ -67,7 +67,7 @@ iPad Air 11-inch (M3), 4-bit weights, 8 prompts:
 
 | Part | License |
 |---|---|
-| Code in this repo | [MIT](LICENSE). The `cohere2` model code is a port of [mlx-lm](https://github.com/ml-explore/mlx-lm), copyright Apple Inc., MIT |
+| Code in this repo | [MIT](LICENSE). The `cohere2` model code is a port of [mlx-lm](https://github.com/ml-explore/mlx-lm), copyright Apple Inc., MIT ([notice](ThirdPartyNotices.md)) |
 | Model weights (not in this repo) | [CC-BY-NC 4.0](https://cohere.com/cohere-labs-cc-by-nc-license) and the [Cohere Labs Acceptable Use Policy](https://docs.cohere.com/docs/c4ai-acceptable-use-policy). Non-commercial use only |
 
 Tiny Aya is the work of Cohere Labs: [technical report](https://arxiv.org/abs/2603.11510). This project is not affiliated with Cohere.

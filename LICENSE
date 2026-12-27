@@ -1,8 +1,6 @@
 MIT License
 
 Copyright (c) 2026 Omar Doucoure
-Copyright © 2023 Apple Inc. (Sources/TinyAyaMLX/Cohere2.swift and
-Cohere2Configuration.swift, ported from mlx_lm/models/cohere2.py in mlx-lm)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
