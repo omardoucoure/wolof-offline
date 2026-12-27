@@ -6,7 +6,7 @@ mlx-swift-lm 3.33.0 does not include the `cohere2` architecture. This package ad
 
 ## Use
 
-The package is in the `swift` folder. Clone the repo and add that folder to your app as a local package. It needs macOS 14 or iOS 17, and Swift 6.2.
+In Xcode, choose File > Add Package Dependencies, enter `https://github.com/omardoucoure/wolof-offline` and add the `TinyAyaMLX` library. It needs macOS 14 or iOS 17, and Swift 6.2.
 
 ```swift
 import TinyAyaMLX
@@ -40,11 +40,9 @@ MLX compiles GPU shaders, so build with `xcodebuild`. If Xcode asks for it, inst
 
 ```bash
 hf download oxmo88/tiny-aya-earth-mlx-4bit --local-dir models/tiny-aya-earth-4bit
-cd swift
 xcodebuild build -scheme parity -destination 'platform=macOS,arch=arm64' \
   -configuration Release -derivedDataPath .build/xcode -skipMacroValidation
-cd ..
-swift/.build/xcode/Build/Products/Release/parity \
+.build/xcode/Build/Products/Release/parity \
   models/tiny-aya-earth-4bit spike/parity-reference.json
 ```
 
