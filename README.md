@@ -59,7 +59,7 @@ iPad Air 11-inch (M3), 4-bit weights, 8 prompts:
 
 ## Limits
 
-- This repo has no quality evaluation of the 4-bit model in Wolof or French.
+- A native Wolof speaker graded 8 prompts blind: 5 passed. Wolof to French passed 2 of 2, French to Wolof 2 of 4, French chat 1 of 1 and Wolof chat 0 of 1. This is too small to be a benchmark.
 - The speed table covers one iPad, not an iPhone.
 - The `cachecheck` tool needs a LoRA adapter that is not published.
 
